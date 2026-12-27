@@ -53,6 +53,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [G
 | [0058-length-of-last-word](https://github.com/sidhantmore1970-blip/LeetCodeProblem/tree/master/0058-length-of-last-word) |
 | [0242-valid-anagram](https://github.com/sidhantmore1970-blip/LeetCodeProblem/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/sidhantmore1970-blip/LeetCodeProblem/tree/master/0344-reverse-string) |
+| [3894-traffic-signal-color](https://github.com/sidhantmore1970-blip/LeetCodeProblem/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
@@ -76,6 +77,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [G
 | [0231-power-of-two](https://github.com/sidhantmore1970-blip/LeetCodeProblem/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/sidhantmore1970-blip/LeetCodeProblem/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/sidhantmore1970-blip/LeetCodeProblem/tree/master/0877-stone-game) |
+| [3894-traffic-signal-color](https://github.com/sidhantmore1970-blip/LeetCodeProblem/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
@@ -130,4 +132,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [G
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/sidhantmore1970-blip/LeetCodeProblem/tree/master/0069-sqrtx) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/sidhantmore1970-blip/LeetCodeProblem/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
