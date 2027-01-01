@@ -47,6 +47,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [G
 | [0595-big-countries](https://github.com/sidhantmore1970-blip/LeetCodeProblem/tree/master/0595-big-countries) |
 | [0596-classes-with-at-least-5-students](https://github.com/sidhantmore1970-blip/LeetCodeProblem/tree/master/0596-classes-with-at-least-5-students) |
 | [0607-sales-person](https://github.com/sidhantmore1970-blip/LeetCodeProblem/tree/master/0607-sales-person) |
+| [1378-replace-employee-id-with-the-unique-identifier](https://github.com/sidhantmore1970-blip/LeetCodeProblem/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1683-invalid-tweets](https://github.com/sidhantmore1970-blip/LeetCodeProblem/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/sidhantmore1970-blip/LeetCodeProblem/tree/master/1757-recyclable-and-low-fat-products) |
 ## String
