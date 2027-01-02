@@ -1,9 +1,8 @@
 class Solution:
     def reverseString(self, s: List[str]) -> None:
-        l = 0
-        r = len(s) - 1
-
-        while l < r:
-            s[l], s[r] = s[r], s[l]
-            l += 1
-            r -= 1
+        a=0
+        b=len(s)-1
+        while a<=b:
+            s[a],s[b] = s[b],s[a]
+            a+=1
+            b-=1
