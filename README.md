@@ -80,6 +80,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [G
 | [0066-plus-one](https://github.com/sidhantmore1970-blip/LeetCodeProblem/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/sidhantmore1970-blip/LeetCodeProblem/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/sidhantmore1970-blip/LeetCodeProblem/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/sidhantmore1970-blip/LeetCodeProblem/tree/master/0258-add-digits) |
 | [0509-fibonacci-number](https://github.com/sidhantmore1970-blip/LeetCodeProblem/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/sidhantmore1970-blip/LeetCodeProblem/tree/master/0877-stone-game) |
 | [3894-traffic-signal-color](https://github.com/sidhantmore1970-blip/LeetCodeProblem/tree/master/3894-traffic-signal-color) |
@@ -140,5 +141,10 @@ Collection of LeetCode questions to ace the coding interview! - Created using [G
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/sidhantmore1970-blip/LeetCodeProblem/tree/master/0258-add-digits) |
 | [3894-traffic-signal-color](https://github.com/sidhantmore1970-blip/LeetCodeProblem/tree/master/3894-traffic-signal-color) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/sidhantmore1970-blip/LeetCodeProblem/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
